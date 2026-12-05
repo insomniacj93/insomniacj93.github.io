@@ -1,0 +1,16 @@
+:root { color-scheme: dark; }
+body {
+  margin: 0;
+  background: #07090d;
+  color: #cfd4dc;
+  font: 16px/1.65 'Segoe UI', system-ui, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 64px 24px 96px; }
+.marca { margin: 0 0 8px; font-size: 13px; letter-spacing: 0.4em; color: #5ee6f0; }
+.marca a { color: inherit; text-decoration: none; }
+h1 { margin: 0 0 24px; font-weight: 300; font-size: 30px; color: #e4e7ec; }
+h2 { margin: 32px 0 8px; font-weight: 500; font-size: 17px; color: #e4e7ec; }
+.data { color: #7a8392; font-size: 14px; }
+a { color: #5ee6f0; }
+code { font-size: 14px; color: #e4e7ec; }
+li { margin: 6px 0; }
